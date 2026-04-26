@@ -1,0 +1,8 @@
+[09:00] @dev_lead: Is the HMAC implementation for webhooks done?
+[09:05] @backend_rob: Almost. The secret is sent in the `X-TaskFlow-Signature` header. 
+[09:10] @dev_lead: Make sure to document the `REVIEW` status for tasks. It's new in v2.
+[09:12] @frontend_sara: Also, the Kanban board now has a 'Review' column between 'In Progress' and 'Done'.
+[09:15] @backend_rob: Wait, did we decide to support bulk deletes?
+[09:16] @dev_lead: No, not yet. Only individual deletes for now: `DELETE /api/tasks/:id`.
+[09:20] @frontend_sara: I'm seeing 403s when a MEMBER tries to invite someone.
+[09:21] @backend_rob: That's correct. Only ADMIN or OWNER. If they get a 403, it's working as intended.

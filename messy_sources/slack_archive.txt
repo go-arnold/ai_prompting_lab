@@ -1,0 +1,8 @@
+[10:15 AM] @jdoe: Hey, did we fix the onboarding flow? New users are confused.
+[10:17 AM] @smith: Yeah, basically they sign up, then they land on the Dashboard. They need to click the "+" button in the top right to start.
+[10:18 AM] @jdoe: Should we mention the views?
+[10:19 AM] @smith: Oh right, the toggle between 'List' and 'Board' (Kanban) is right next to the search bar.
+[10:20 AM] @jdoe: And what about the profile?
+[10:21 AM] @smith: Profile is under the avatar icon. They can change their username there.
+[10:25 AM] @qa_lead: I'm seeing a lot of 500 errors when people don't put a date in.
+[10:26 AM] @smith: Ah, tell them to use the date picker, don't type it in manually for now.

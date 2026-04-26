@@ -1,0 +1,6 @@
+[11:00] @support_amy: User "PowerUser99" says they can't find the "Invite" button.
+[11:05] @product_pete: It's only in the "Team Settings" tab under the "Members" sub-menu. 
+[11:10] @support_amy: Another user is asking why they can't set priority to 10.
+[11:12] @product_pete: Priority is 1 to 5. 5 is highest. 10 will just fail with a 400 validation error.
+[11:15] @support_amy: We have a lot of people asking about "Archive" vs "Delete".
+[11:17] @product_pete: Delete is permanent. Archive just hides it from the default Board view but keeps the data for history.
